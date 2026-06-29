@@ -1,0 +1,4 @@
+# SPA fallback: every path serves index.html so client-side routing works.
+# Vite copies files in public/ to the dist root, so this lands at dist/_redirects.
+# Works on Cloudflare Pages and Netlify.
+/*    /index.html    200
